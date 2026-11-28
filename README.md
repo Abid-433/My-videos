@@ -18,4 +18,4 @@
 | 45–55s | The whole class yawns in a chain reaction |
 | 55–65s | The mirror neuron winks at the camera |
 
-Made with AI-generated pastel illustrations + programmatic animation (Ken Burns motion, crossfades, Bengali text overlays, ambient music).
+Made with AI-generated Pixar-style 3D illustrations + programmatic animation (Ken Burns motion, crossfades, Bengali text overlays, ambient music).
